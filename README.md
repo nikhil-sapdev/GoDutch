@@ -1,7 +1,5 @@
 # GoDutch — Travel Expense Splitter
 
-[![GoDutch](public/icon.svg)](https://nikhil-sapdev.github.io/GoDutch/)
-
 **GoDutch** is a free, mobile-friendly travel expense splitter for groups, roommates, holidays, and shared trips. Create a trip, add expenses, choose how each cost is divided, and use simplified balances to see who owes whom with the fewest payments.
 
 The app is a **progressive web app (PWA)**. It works on iPhone and Android, can be added to a phone's home screen, and works offline after it has been opened once.
